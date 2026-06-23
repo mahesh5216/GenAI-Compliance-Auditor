@@ -1,0 +1,4 @@
+ai_env/
+chroma_db/
+uploaded_docs/
+__pycache__/
